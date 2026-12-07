@@ -43,7 +43,8 @@ export const projects = [
       "A platform that enables customers to purchase partner vouchers and redeem them at participating merchant locations.",
     contribution:
       "Led a five-engineer team in delivering the platform. Add a more detailed account of your individual technical contributions here.",
-    scale: "Retail partners included Shoprite and SPAR.",
+    scale:
+      "Retail partners included major shopping malls and merchants in Nigeria.",
     technologies: ["Java", "React", "Microservices", "Docker", "Kubernetes"],
   },
   {
@@ -53,7 +54,8 @@ export const projects = [
       "A loyalty solution that awards points for customer purchases and selected service interactions according to configurable business rules.",
     contribution:
       "Describe the services, rules engine, integrations or user-facing capabilities you personally worked on.",
-    scale: "Avoid publishing confidential usage or commercial metrics.",
+    scale:
+      "Integrated to over 10 brands in the Nigeria market to drive user engagement and customer loyalty.",
     technologies: [
       "Backend services",
       "Business rules",
@@ -68,8 +70,15 @@ export const projects = [
       "A payment platform delivered during your time at Babban Gona to support business operations.",
     contribution:
       "Led a five-engineer team. Add the architecture, integrations and your own implementation responsibilities where disclosure is permitted.",
-    scale: "Use only approved, verifiable outcome measures.",
-    technologies: ["Node.js", "TypeScript", "PostgreSQL", "Docker", "GCP"],
+    scale: "Served over 50,000 users across Nigeria.",
+    technologies: [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Docker",
+      "GCP",
+      "Reactjs",
+    ],
   },
 ];
 
@@ -79,7 +88,7 @@ export const experience = [
     role: "Senior Software Developer",
     period: "May 2022 – Present",
     detail:
-      "Enterprise loyalty, promotional, voucher and customer-rewards platforms; backend services, frontend applications, messaging, Kubernetes delivery and monitoring.",
+      "Enterprise loyalty, Payment Gateway Integration,  promotional, voucher and customer-rewards platforms; backend services, frontend applications, messaging, Kubernetes delivery and monitoring.",
   },
   {
     company: "Babban Gona",
@@ -141,6 +150,7 @@ export const skillGroups = [
       "Jenkins",
       "Argo CD",
       "GitHub Actions",
+      "Cloudflare R2",
     ],
   },
   {
